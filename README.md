@@ -34,3 +34,5 @@ Debes establecerla como **variable de entorno** antes de ejecutar.
 ### En Windows (CMD)
 ```bash
 setx OPENAI_API_KEY "tu_clave_aqui" 
+javac.ChatbotConsole.java
+java.ChatbotConsole
